@@ -1,3 +1,3 @@
 Line 1
-main with conflicts
+Changes from main
 line 3
